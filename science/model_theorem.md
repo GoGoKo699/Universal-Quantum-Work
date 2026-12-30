@@ -160,10 +160,10 @@ The value is conventionally zero if no level has the required population; in tha
 In particular,
 
 ```math
-\frac{X_n}{n}\xrightarrow{\Pr}f(\rho),
+\frac{X_n}{n}\overset{\Pr}{\to} f(\rho),
 \qquad
 \frac{\mathrm{Tr}(H_W\omega_n(\rho))}{n}
-\longrightarrow f(\rho).
+\to f(\rho).
 \qquad\text{(M12)}
 ```
 
