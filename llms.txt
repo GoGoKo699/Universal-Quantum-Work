@@ -32,3 +32,8 @@ Keep the public account scientific. Each theorem and proof has an authoritative 
 ## Learning-source convention
 
 Lostaglio, An introductory review of the resource theory approach to thermodynamics, arXiv:1807.11549v2 (7 October 2019), is the single educational anchor. Its PDF section lettering is used throughout the learning route. Primary research references remain separate proof and attribution sources. The common milestone map is independent of any reader’s assessment or progress.
+
+## Uniform work extraction and the exact energy-tail deficit
+
+- [Model and proof](science/extension.md) — For every mean-energy-bounded oscillator family, the asymptotic minimax absolute work error and positive shortfall per copy equal the limiting worst tail energy, so uniform extraction is equivalent to uniform integrability.
+- [Finite check](verification/check_extension.py)

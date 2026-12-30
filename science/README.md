@@ -41,3 +41,7 @@ The [related-work account](../references/related_work.md) identifies which compo
 The [finite checks](../verification/README.md) verify representative dilation formulas and energy-conserving permutations, including coherent inputs. They complement the proofs; they cannot establish an asymptotic theorem about all infinite-dimensional sources.
 
 For the educational entry point, use the [Lostaglio bridge](../learning/anchor_bridge.md) and [30-milestone map](../learning/milestones.md). Return to the [repository overview](../README.md).
+
+## [Uniform work extraction and the exact energy-tail deficit](extension.md)
+
+For every mean-energy-bounded oscillator family, the asymptotic minimax absolute work error and positive shortfall per copy equal the limiting worst tail energy, so uniform extraction is equivalent to uniform integrability.

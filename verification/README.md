@@ -39,3 +39,7 @@ The authoritative proofs are:
 - [Converse](../science/converse.md) and [output boundary](../science/output_boundary.md), for optimality and the canonical-label obstruction.
 
 The scripts use standard plotting and numerical linear algebra. Every displayed curve is generated from the scientific formulas, without fitted data or illustrative image generation.
+
+## [Uniform work extraction and the exact energy-tail deficit](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and the standard library. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
