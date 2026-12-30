@@ -484,3 +484,9 @@ Dependencies identify the earlier milestones needed for a conceptual step. The n
 **Source pointers:** Lostaglio [§I.C, §II.C.2–3, and §III.A.2–4][L]; [model and theorem](../science/model_theorem.md), Theorem M1 and §6; [scientific route](../science/README.md).
 
 [L]: https://arxiv.org/abs/1807.11549v2
+
+## Apply the final milestone
+
+Take the family supported at level one and a moving level m, with probability 3/[4(m−1)] at the moving level. Compute its trace limit, limiting tail energy and exact n-copy distance to the limit. Explain why a clipped battery test rules out the half-gap minimax error of an unconstrained estimator.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

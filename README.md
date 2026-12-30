@@ -12,6 +12,12 @@ f(\rho)=\frac{D(\rho\Vert\tau)}{\beta}
 
 Here $`X_n`$ is the energy gained by one fixed oscillator battery, initially in its ground state; $`n`$ counts every supplied specimen, including training specimens. In the harmonic-oscillator case, the theorem covers **every finite-mean-energy state**, including coherent superpositions and slowly decaying population tails. The convergence is for each fixed source; it has no common sample-size guarantee over the whole class.
 
+## Exactly when one engine works uniformly
+
+For any nonempty family of oscillator states with a common finite mean-energy bound, the best asymptotic worst-case mean absolute error in work per copy equals **the energy that can remain above arbitrarily high cutoffs**. The same source-independent engine attains this limit for every such family. Uniform convergence holds precisely when the energy tails vanish uniformly.
+
+See the [minimax theorem](science/extension.md) and [rare-excitation check](verification/check_extension.py). On the whole energy ball of radius E the limiting error equals E, even though the error vanishes for each fixed state.
+
 ## The mechanism
 
 The main step is a finite thermal replacement channel. It keeps the low-energy block, including its coherence, and replaces the discarded population by a finite Gibbs state:
